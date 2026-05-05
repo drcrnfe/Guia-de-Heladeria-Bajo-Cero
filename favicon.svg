@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="titleDesc">
+  <title id="titleDesc">Latam Bajo Cero icono</title>
+  <rect width="64" height="64" rx="16" fill="#0d0d0d"/>
+  <circle cx="32" cy="20" r="10" fill="#FA8CB1"/>
+  <circle cx="32" cy="34" r="10" fill="#F0C459"/>
+  <circle cx="32" cy="48" r="10" fill="#754C24"/>
+  <path d="M22 20 C26 26 38 26 42 20" stroke="#0d0d0d" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M22 34 C26 40 38 40 42 34" stroke="#0d0d0d" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

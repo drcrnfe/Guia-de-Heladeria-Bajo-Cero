@@ -17,14 +17,24 @@ img{max-width:100%;display:block}
 a{text-decoration:none}
 
 /* NAV */
-.lbc-nav{background:var(--negro);border-bottom:2px solid var(--marron);padding:.7rem 0;position:sticky;top:0;z-index:1000}
-.navbar-brand{font-weight:900;font-size:1.2rem;text-transform:uppercase;letter-spacing:.02em}
-.brand-l{color:var(--marron)} .brand-b{color:var(--rosa)} .brand-c{color:var(--amarillo)}
-.nav-link{color:#bbb!important;font-size:var(--xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;transition:color .2s}
-.nav-link:hover,.nav-link.active{color:var(--rosa)!important}
-.btn-nav{background:var(--rosa);color:var(--negro)!important;font-weight:700;font-size:var(--xs);text-transform:uppercase;border-radius:var(--pill);padding:.4rem 1.2rem;border:none;transition:background .2s}
-.btn-nav:hover{background:var(--amarillo)}
-.menu-icon{color:var(--rosa);font-size:1.4rem}
+.navbar{position:sticky;top:0;z-index:100;background:transparent;padding:.95rem 0}
+.navbar .container{align-items:center;}
+.brand{font-weight:900;font-size:1.4rem;text-transform:uppercase;letter-spacing:-.02em;display:flex;align-items:center;gap:.35rem}
+.bl{color:var(--marron)}.bb{color:var(--rosa)}.bc{color:var(--amarillo)}
+.nav-link{color:#fff!important;font-size:.95rem;font-weight:700;text-transform:none;letter-spacing:.02em;transition:color .2s}
+.nav-link:hover,.nav-link.active{color:var(--amarillo)!important}
+.btn-nav{background:var(--rosa);color:#111!important;font-weight:800;font-size:.85rem;text-transform:uppercase;border-radius:999px;padding:.75rem 1.6rem;border:none;transition:transform .2s,box-shadow .2s}
+.btn-nav:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(255,138,159,.18)}
+.menu-icon{color:var(--rosa);font-size:1.5rem}
+
+.hero{min-height:80vh;display:flex;align-items:center;position:relative;background:url('../Assets/Imagenes/ChileBajoCero131.jpg') center/cover no-repeat}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.24) 0%,rgba(10,10,10,.88) 100%)}
+.hero .container{position:relative;z-index:2}
+.hero-copy{max-width:680px;padding:4rem 0}
+.hero h1{font-size:clamp(3.5rem,6vw,5rem);line-height:1.02;text-transform:uppercase;letter-spacing:.02em;color:#fff;margin-bottom:1.25rem}
+.hero p{color:rgba(255,255,255,.9);font-size:1.05rem;line-height:1.8;max-width:34rem;margin-bottom:2rem}
+.hero-cta{display:inline-flex;align-items:center;gap:.45rem;padding:.95rem 1.7rem;border-radius:999px;font-weight:800;font-size:.95rem;background:var(--rosa);color:#111;border:none;box-shadow:0 18px 36px rgba(255,138,159,.18);transition:transform .2s}
+.hero-cta:hover{transform:translateY(-2px)}
 
 /* SECTIONS */
 .sec{padding:5rem 0}
@@ -196,3 +206,10 @@ a{text-decoration:none}
 .paso-no-margin{margin-bottom:0}
 .icon-large{font-size:2.2rem}
 .card-label{font-weight:700;font-size:var(--sm);text-transform:uppercase}
+
+/* REGION CARDS - Updated to match chilebajocero.com/heladerias/ */
+.reg-card{display:block;background:none;border:none;padding:1rem;color:#fff;text-align:center;transition:color .2s;text-decoration:none}
+.reg-card:hover{color:var(--rosa)}
+.reg-nm{font-size:var(--md);font-weight:700;text-transform:uppercase;margin-bottom:.3rem}
+.reg-ico{font-size:1.3rem;margin-bottom:.4rem}
+.reg-ct{font-size:var(--xs);color:var(--gris)}
