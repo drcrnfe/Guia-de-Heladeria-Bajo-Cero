@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -15,8 +15,8 @@
 <nav>
   <div class="nav-in container-fluid px-3 px-md-4">
     <a href="#" class="nav-logo">
-      <div class="nav-logo-mark">🍦</div>
-      <div class="nav-logo-name"><div class="top">Latam Bajo Cero</div><div class="sub">Guía de Heladería</div></div>
+      <span class="nav-logo-mark">🍦</span>
+      <span class="nav-logo-name"><span class="top">Latam Bajo Cero</span><span class="sub">Guía de Heladería</span></span>
     </a>
     <ul class="nav-links">
       <li><a href="#directorio">Directorio</a></li>
@@ -29,19 +29,21 @@
       <a href="#" class="btn btn-white btn-sm">Ingresar</a>
       <a href="#suscripcion" class="btn btn-brown btn-sm">Suscribirse</a>
     </div>
-    <div class="hamburger" aria-label="Menú"><span></span><span></span><span></span></div>
+    <button class="hamburger" type="button" aria-label="Menú"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
+<main>
+
 <section class="hero">
-  <div class="hero-glow"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
   <div class="hero-content">
-    <div class="hero-eyebrow">Primera comunidad heladera latinoamericana</div>
-    <div style="margin-bottom:1.25rem">
+    <p class="hero-eyebrow">Primera comunidad heladera latinoamericana</p>
+    <h1 class="hero-heading">
       <span class="ht1">Guía de</span>
       <span class="ht2">la industria de la felicidad</span>
       <span class="ht3">Heladería</span>
-    </div>
+    </h1>
     <p class="hero-desc">Directorio, formación, asesoría y comunidad para emprendedores, artesanos y empresas del rubro heladero en toda Latinoamérica.</p>
     <div class="hero-actions">
       <a href="#directorio" class="btn btn-yellow btn-lg">Explorar directorio →</a>
@@ -54,7 +56,7 @@
       <div><div class="stat-num">$20</div><div class="stat-lbl">USD / mes</div></div>
     </div>
   </div>
-  <div class="hero-visual">
+  <div class="hero-visual" aria-hidden="true">
     <div class="hero-frame">
       <span class="hero-frame-emoji">🍨</span>
       <span class="hero-frame-lbl">Reemplazar con foto real</span>
@@ -71,11 +73,11 @@
 <section id="directorio" class="dir-sec sec">
   <div class="container-fluid wrap px-3 px-md-4">
     <div class="sec-row">
-      <div>
+      <header class="sec-head">
         <p class="sec-lbl lbl-muted">📂 Directorio</p>
-        <h2 class="t-h1" style="color:var(--white)">INDUSTRIA<br>HELADERA</h2>
-        <p style="font-size:15px;font-weight:300;color:rgba(255,255,255,.4);max-width:400px;margin-top:.75rem">Fabricantes, insumos, maquinaria, heladerías y más en toda Latinoamérica.</p>
-      </div>
+        <h2 class="t-h1 text-white">INDUSTRIA<br>HELADERA</h2>
+        <p class="sec-desc sec-desc-dk">Fabricantes, insumos, maquinaria, heladerías y más en toda Latinoamérica.</p>
+      </header>
       <a href="#" class="btn btn-white">Ver todo →</a>
     </div>
   </div>
@@ -84,11 +86,11 @@
 <section id="guia" class="guia-sec sec">
   <div class="container-fluid wrap px-3 px-md-4">
     <div class="sec-row">
-      <div>
+      <header class="sec-head">
         <p class="sec-lbl lbl-pink">📖 Guía</p>
         <h2 class="t-h1">APRENDE<br>EL OFICIO</h2>
-        <p style="font-size:15px;font-weight:300;color:var(--choco-500);max-width:380px;margin-top:.75rem">Artículos técnicos, tendencias y datos de mercado para heladeros profesionales.</p>
-      </div>
+        <p class="sec-desc sec-desc-lt">Artículos técnicos, tendencias y datos de mercado para heladeros profesionales.</p>
+      </header>
       <a href="#" class="btn btn-brown">Ver todos →</a>
     </div>
     <div class="art-grid">
@@ -112,9 +114,9 @@
         <div class="art-thumb" style="background:linear-gradient(135deg,#78632E,#3C3016)"><span class="art-cat cat-mkt">📊 Mercado</span>📈</div>
         <div class="art-body"><h3 class="art-title">Cifras del mercado heladero LATAM 2025</h3><p class="art-desc">Tamaño de mercado, crecimiento por país y oportunidades de inversión en la región.</p><span class="art-link">Leer artículo</span></div>
       </a>
-      <a href="#suscripcion" class="art-card rv" style="border:1.5px dashed rgba(88,57,28,.15);background:transparent">
-        <div class="art-thumb" style="background:rgba(88,57,28,.04);font-size:48px">✍️</div>
-        <div class="art-body"><h3 class="art-title" style="color:var(--choco-400)">Contenido exclusivo para suscriptores</h3><p class="art-desc">Accedé a todo el contenido con el plan Suscriptor por $20 USD/mes.</p><span class="btn btn-brown btn-sm" style="margin-top:4px;display:inline-flex">Ver planes →</span></div>
+      <a href="#suscripcion" class="art-card art-card--teaser rv">
+        <div class="art-thumb art-thumb--teaser">✍️</div>
+        <div class="art-body"><h3 class="art-title art-title--muted">Contenido exclusivo para suscriptores</h3><p class="art-desc">Accedé a todo el contenido con el plan Suscriptor por $20 USD/mes.</p><span class="btn btn-brown btn-sm btn-mt">Ver planes →</span></div>
       </a>
     </div>
   </div>
@@ -123,11 +125,11 @@
 <section id="university" class="uni-sec sec">
   <div class="container-fluid wrap px-3 px-md-4">
     <div class="sec-row">
-      <div>
+      <header class="sec-head">
         <p class="sec-lbl lbl-gold">🎓 Bajo Cero University</p>
-        <h2 class="t-h1" style="color:var(--white)">FORMACIÓN<br>PROFESIONAL</h2>
-        <p style="font-size:15px;font-weight:300;color:rgba(255,255,255,.4);max-width:400px;margin-top:.75rem">Clases en vivo con el chef Walthari Matthei Olfos, más de 30 años de trayectoria.</p>
-      </div>
+        <h2 class="t-h1 text-white">FORMACIÓN<br>PROFESIONAL</h2>
+        <p class="sec-desc sec-desc-dk">Clases en vivo con el chef Walthari Matthei Olfos, más de 30 años de trayectoria.</p>
+      </header>
     </div>
     <div class="curso-grid">
       <div class="curso-card rv">
@@ -136,9 +138,9 @@
           <div style="font-size:72px">🍦</div>
         </div>
         <div class="curso-body">
-          <div class="curso-name">Pack Full</div>
+          <h3 class="curso-name">Pack Full</h3>
           <div class="curso-meta"><span>📚 8 módulos</span><span>⏱ 12h</span><span>👥 120</span></div>
-          <button class="curso-cta active">Ver con suscripción</button>
+          <button class="curso-cta active" type="button">Ver con suscripción</button>
         </div>
       </div>
       <div class="curso-card rv">
@@ -148,9 +150,9 @@
           <div class="curso-solo">🔒 SOLO SUSCRIPTORES</div>
         </div>
         <div class="curso-body">
-          <div class="curso-name">Maestría en Gelato Italiano</div>
+          <h3 class="curso-name">Maestría en Gelato Italiano</h3>
           <div class="curso-meta"><span>📚 14 módulos</span><span>⏱ 24h</span><span>👥 340</span></div>
-          <button class="curso-cta">Ver con suscripción</button>
+          <button class="curso-cta" type="button">Ver con suscripción</button>
         </div>
       </div>
       <div class="curso-card rv">
@@ -159,26 +161,26 @@
           <div style="font-size:72px">📈</div>
         </div>
         <div class="curso-body">
-          <div class="curso-name">Pack Gestión Pro</div>
+          <h3 class="curso-name">Pack Gestión Pro</h3>
           <div class="curso-meta"><span>📚 10 módulos</span><span>⏱ 18h</span><span>👥 88</span></div>
-          <button class="curso-cta">Ver con suscripción</button>
+          <button class="curso-cta" type="button">Ver con suscripción</button>
         </div>
       </div>
     </div>
-    <div class="becas rv">
-      <span style="font-size:22px">🎁</span>
+    <aside class="becas rv">
+      <span class="becas-icon" aria-hidden="true">🎁</span>
       <p>Latam Bajo Cero University cuenta con <strong>becas disponibles</strong> para el programa <strong>"Gelato Studio"</strong>. <a href="#">Postulá acá →</a></p>
-    </div>
+    </aside>
   </div>
 </section>
 
 <section id="suscripcion" class="sus-sec sec">
   <div class="container-fluid wrap px-3 px-md-4">
-    <div style="text-align:center;margin-bottom:3rem">
+    <header class="sec-center-head">
       <p class="sec-lbl lbl-muted">⭐ Planes</p>
-      <h2 class="t-h1" style="color:var(--white)">ELIGE TU PLAN</h2>
-      <p style="font-size:15px;font-weight:300;color:rgba(255,255,255,.4);text-align:center;margin:.75rem auto 0">Acceso libre para comenzar. Suscriptor para dominar la industria.</p>
-    </div>
+      <h2 class="t-h1 text-white">ELIGE TU PLAN</h2>
+      <p class="sec-desc sec-desc-dk sec-desc-centered">Acceso libre para comenzar. Suscriptor para dominar la industria.</p>
+    </header>
     <div class="planes rv">
       <div class="plan-sus">
         <div class="plan-top">
@@ -190,19 +192,22 @@
           <div class="plan-period plan-period-dark">Cancela cuando quieras</div>
         </div>
         <div class="divider-dark"></div>
-        <div class="feats">
-          <div class="feat dk"><span class="fi-gold">✓</span>Directorio completo (2.100+ listados)</div>
-          <div class="feat dk"><span class="fi-gold">✓</span>Datos de contacto de empresas</div>
-          <div class="feat dk"><span class="fi-gold">✓</span>University Bajo Cero · Todos los cursos</div>
-          <div class="feat dk"><span class="fi-gold">✓</span>Recetas y técnicas exclusivas</div>
-          <div class="feat dk"><span class="fi-gold">✓</span>Newsletter profesional semanal</div>
-          <div class="feat dk"><span class="fi-gold">✓</span>Comunidad LATAM · Networking</div>
-          <div class="feat dk"><span class="fi-gold">✓</span>Descuentos en eventos del sector</div>
-          <div class="feat dk"><span class="fi-gold">✓</span>Base de datos de precios del mercado</div>
-        </div>
+        <ul class="feats">
+          <li class="feat dk"><span class="fi-gold">✓</span>Directorio completo (2.100+ listados)</li>
+          <li class="feat dk"><span class="fi-gold">✓</span>Datos de contacto de empresas</li>
+          <li class="feat dk"><span class="fi-gold">✓</span>University Bajo Cero · Todos los cursos</li>
+          <li class="feat dk"><span class="fi-gold">✓</span>Recetas y técnicas exclusivas</li>
+          <li class="feat dk"><span class="fi-gold">✓</span>Newsletter profesional semanal</li>
+          <li class="feat dk"><span class="fi-gold">✓</span>Comunidad LATAM · Networking</li>
+          <li class="feat dk"><span class="fi-gold">✓</span>Descuentos en eventos del sector</li>
+          <li class="feat dk"><span class="fi-gold">✓</span>Base de datos de precios del mercado</li>
+        </ul>
         <div class="divider-dark"></div>
-        <div><div class="plan-input-lbl">Tu correo <span style="opacity:.4">ⓘ</span></div><input class="plan-input" type="email" placeholder="tu@correo.com"></div>
-        <button class="plan-btn-s" id="planBtn">Ingresá un email válido</button>
+        <div>
+          <label class="plan-input-lbl" for="planEmail">Tu correo <span class="plan-input-hint" aria-hidden="true">ⓘ</span></label>
+          <input class="plan-input" id="planEmail" type="email" placeholder="tu@correo.com">
+        </div>
+        <button class="plan-btn-s" id="planBtn" type="button">Ingresá un email válido</button>
         <div class="plan-tos">Si iniciás sesión primero · <a href="#">Términos de servicio</a></div>
       </div>
       <div class="plan-grat">
@@ -212,18 +217,18 @@
           <div class="plan-period plan-period-light">Para siempre</div>
         </div>
         <div class="divider-light"></div>
-        <div class="feats">
-          <div class="feat lt"><span class="fi-green">✓</span>Ver 10 listados del directorio</div>
-          <div class="feat lt"><span class="fi-green">✓</span>Leer artículos del blog (selección)</div>
-          <div class="feat lt"><span class="fi-green">✓</span>Ver catálogo de cursos</div>
-          <div class="feat lt off"><span class="fi-xl">✗</span>Datos de contacto de empresas</div>
-          <div class="feat lt off"><span class="fi-xl">✗</span>Directorio completo (2.100+ listados)</div>
-          <div class="feat lt off"><span class="fi-xl">✗</span>University Bajo Cero · Todos los cursos</div>
-          <div class="feat lt off"><span class="fi-xl">✗</span>Recetas y técnicas exclusivas</div>
-          <div class="feat lt off"><span class="fi-xl">✗</span>Newsletter profesional semanal</div>
-        </div>
+        <ul class="feats">
+          <li class="feat lt"><span class="fi-green">✓</span>Ver 10 listados del directorio</li>
+          <li class="feat lt"><span class="fi-green">✓</span>Leer artículos del blog (selección)</li>
+          <li class="feat lt"><span class="fi-green">✓</span>Ver catálogo de cursos</li>
+          <li class="feat lt off"><span class="fi-xl">✗</span>Datos de contacto de empresas</li>
+          <li class="feat lt off"><span class="fi-xl">✗</span>Directorio completo (2.100+ listados)</li>
+          <li class="feat lt off"><span class="fi-xl">✗</span>University Bajo Cero · Todos los cursos</li>
+          <li class="feat lt off"><span class="fi-xl">✗</span>Recetas y técnicas exclusivas</li>
+          <li class="feat lt off"><span class="fi-xl">✗</span>Newsletter profesional semanal</li>
+        </ul>
         <div class="divider-light"></div>
-        <button class="plan-btn-g">Registrarme gratis</button>
+        <button class="plan-btn-g" type="button">Registrarme gratis</button>
         <div class="plan-actual">Plan actual</div>
       </div>
     </div>
@@ -233,28 +238,28 @@
 <section id="asesoria" class="srv-sec sec">
   <div class="container-fluid wrap px-3 px-md-4">
     <div class="sec-row">
-      <div>
+      <header class="sec-head">
         <p class="sec-lbl lbl-pink">🤝 Servicios</p>
         <h2 class="t-h1">ASESORÍA<br>&amp; EVENTOS</h2>
-      </div>
+      </header>
     </div>
   </div>
 </section>
 
 <section class="paises-sec sec">
   <div class="container-fluid wrap px-3 px-md-4">
-    <div style="text-align:center">
+    <header class="text-center">
       <p class="sec-lbl lbl-gold">🌎 Cobertura</p>
-      <h2 class="t-h1" style="color:var(--white)">INDUSTRIA<br>LATINOAMERICANA</h2>
-    </div>
-    <div class="paises-grid">
-      <div class="pais on rv"><span class="pais-flag">🇨🇱</span><span class="pais-name">Chile</span><span class="pais-st">Disponible</span></div>
-      <div class="pais off rv"><span class="pais-flag">🇦🇷</span><span class="pais-name">Argentina</span><span class="pais-st">Próximamente</span></div>
-      <div class="pais off rv"><span class="pais-flag">🇵🇪</span><span class="pais-name">Perú</span><span class="pais-st">Próximamente</span></div>
-      <div class="pais off rv"><span class="pais-flag">🇪🇨</span><span class="pais-name">Ecuador</span><span class="pais-st">Próximamente</span></div>
-      <div class="pais off rv"><span class="pais-flag">🇨🇴</span><span class="pais-name">Colombia</span><span class="pais-st">Próximamente</span></div>
-      <div class="pais off rv"><span class="pais-flag">🇲🇽</span><span class="pais-name">México</span><span class="pais-st">Próximamente</span></div>
-    </div>
+      <h2 class="t-h1 text-white">INDUSTRIA<br>LATINOAMERICANA</h2>
+    </header>
+    <ul class="paises-grid">
+      <li class="pais on rv"><span class="pais-flag">🇨🇱</span><span class="pais-name">Chile</span><span class="pais-st">Disponible</span></li>
+      <li class="pais off rv"><span class="pais-flag">🇦🇷</span><span class="pais-name">Argentina</span><span class="pais-st">Próximamente</span></li>
+      <li class="pais off rv"><span class="pais-flag">🇵🇪</span><span class="pais-name">Perú</span><span class="pais-st">Próximamente</span></li>
+      <li class="pais off rv"><span class="pais-flag">🇪🇨</span><span class="pais-name">Ecuador</span><span class="pais-st">Próximamente</span></li>
+      <li class="pais off rv"><span class="pais-flag">🇨🇴</span><span class="pais-name">Colombia</span><span class="pais-st">Próximamente</span></li>
+      <li class="pais off rv"><span class="pais-flag">🇲🇽</span><span class="pais-name">México</span><span class="pais-st">Próximamente</span></li>
+    </ul>
   </div>
 </section>
 
@@ -269,26 +274,47 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="container-fluid wrap px-3 px-md-4">
     <div class="foot-grid">
       <div>
-        <a href="#" class="nav-logo" style="margin-bottom:4px">
-          <div class="nav-logo-mark">🍦</div>
-          <div class="nav-logo-name"><div class="top">Latam Bajo Cero</div><div class="sub">Guía de Heladería</div></div>
+        <a href="#" class="nav-logo foot-logo">
+          <span class="nav-logo-mark">🍦</span>
+          <span class="nav-logo-name"><span class="top">Latam Bajo Cero</span><span class="sub">Guía de Heladería</span></span>
         </a>
         <p class="foot-tag">La primera comunidad heladera latinoamericana. Acercamos, educamos y conectamos a toda la industria.</p>
-        <div class="foot-social">
-          <a href="https://instagram.com/latambajocero" class="soc">📸</a>
-          <a href="https://facebook.com/chilebajocero" class="soc">👥</a>
-          <a href="#" class="soc">▶️</a>
-          <a href="#" class="soc">💼</a>
-        </div>
+        <nav class="foot-social" aria-label="Redes sociales">
+          <a href="https://instagram.com/latambajocero" class="soc" aria-label="Instagram">📸</a>
+          <a href="https://facebook.com/chilebajocero" class="soc" aria-label="Facebook">👥</a>
+          <a href="#" class="soc" aria-label="YouTube">▶️</a>
+          <a href="#" class="soc" aria-label="LinkedIn">💼</a>
+        </nav>
       </div>
-      <div><div class="foot-col-t">Directorio</div><div class="foot-links"><a href="#">Fabricantes</a><a href="#">Insumos</a><a href="#">Maquinaria</a><a href="#">Heladerías</a><a href="#">Chefs</a><a href="#">Ver todo</a></div></div>
-      <div><div class="foot-col-t">Aprende</div><div class="foot-links"><a href="#">Guía heladera</a><a href="#">Cursos University</a><a href="#">Asesoría</a><a href="#">Eventos</a><a href="#">Becas</a></div></div>
-      <div><div class="foot-col-t">Plataforma</div><div class="foot-links"><a href="#">Registro gratuito</a><a href="#">Plan Suscriptor</a><a href="#">Ingresar</a><a href="#">Contacto</a><a href="#">Nosotros</a></div></div>
-      <div><div class="foot-col-t">Países</div><div class="foot-links"><a href="#">🇨🇱 Chile</a><a href="#" style="opacity:.35;pointer-events:none">🇦🇷 Argentina</a><a href="#" style="opacity:.35;pointer-events:none">🇵🇪 Perú</a><a href="#" style="opacity:.35;pointer-events:none">🇪🇨 Ecuador</a><a href="#" style="opacity:.35;pointer-events:none">🇨🇴 Colombia</a><a href="#" style="opacity:.35;pointer-events:none">🇲🇽 México</a></div></div>
+      <nav aria-label="Directorio">
+        <h3 class="foot-col-t">Directorio</h3>
+        <div class="foot-links"><a href="#">Fabricantes</a><a href="#">Insumos</a><a href="#">Maquinaria</a><a href="#">Heladerías</a><a href="#">Chefs</a><a href="#">Ver todo</a></div>
+      </nav>
+      <nav aria-label="Aprende">
+        <h3 class="foot-col-t">Aprende</h3>
+        <div class="foot-links"><a href="#">Guía heladera</a><a href="#">Cursos University</a><a href="#">Asesoría</a><a href="#">Eventos</a><a href="#">Becas</a></div>
+      </nav>
+      <nav aria-label="Plataforma">
+        <h3 class="foot-col-t">Plataforma</h3>
+        <div class="foot-links"><a href="#">Registro gratuito</a><a href="#">Plan Suscriptor</a><a href="#">Ingresar</a><a href="#">Contacto</a><a href="#">Nosotros</a></div>
+      </nav>
+      <nav aria-label="Países">
+        <h3 class="foot-col-t">Países</h3>
+        <div class="foot-links">
+          <a href="#">🇨🇱 Chile</a>
+          <a href="#" class="link-disabled" aria-disabled="true">🇦🇷 Argentina</a>
+          <a href="#" class="link-disabled" aria-disabled="true">🇵🇪 Perú</a>
+          <a href="#" class="link-disabled" aria-disabled="true">🇪🇨 Ecuador</a>
+          <a href="#" class="link-disabled" aria-disabled="true">🇨🇴 Colombia</a>
+          <a href="#" class="link-disabled" aria-disabled="true">🇲🇽 México</a>
+        </div>
+      </nav>
     </div>
     <div class="foot-bot">
       <p class="foot-copy">© 2026 Latam Bajo Cero · Todos los derechos reservados</p>
