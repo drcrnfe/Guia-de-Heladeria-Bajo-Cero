@@ -1,0 +1,17 @@
+{
+  "name": "guia-heladeria-lbc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guía de Heladería — Latam Bajo Cero. Sitio estático HTML/CSS/JS.",
+  "scripts": {
+    "dev": "npx --yes lite-server",
+    "start": "npx --yes lite-server"
+  },
+  "bs-config": {
+    "port": 3000,
+    "files": ["index.html", "CSS/**/*.css", "js/**/*.js"],
+    "server": {
+      "baseDir": "."
+    }
+  }
+}
